@@ -158,3 +158,8 @@ El chip guarda su propio error y lo corrige.
 ### Ruido: un condensador ayuda
 - **Remedio 1 — hardware:** condensador cerámico de 100 nF entre el pin del sensor y GND, cerca del pin.
 - **Remedio 2 — software:** tomar varias muestras y promediarlas con un filtro.
+
+### Declaración de uso de IA
+>[!NOTE]
+> Para el siguiente resumen se utilizo la herramienta de DeepSek con el objetivo de mejorar la calidad de presentación del resumen mediante el siguiente promt:
+> "De acuerdo a los apuntes que te cargue acerca de la semana 7 necesito que me ayudes a pasarlos a un formato Markdown no quiero que aumentes nada al resumen que ya realice solo quiero que me ayudes a corregir las faltas de ortografía y a estructurar el resumen ademas necesito que revises si lo que escribí dentro del resumen tiene lógica y si no quiero que me digas que partes son las que estan mal para poderlas corregir"
