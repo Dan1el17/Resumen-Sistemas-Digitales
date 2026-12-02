@@ -116,3 +116,11 @@ $$\text{Tiempo de bit} = \frac{1}{\text{baudios}}$$
 
 ### UART
 Se debe acordar la velocidad a la que se va a trabajar. Cuando se está en reposo y no hay comunicación, la línea se queda encendida.
+
+### Declaración de uso de IA
+>[!NOTE]
+> Para el siguiente resumen se utilizo la herramienta de DeepSek con el objetivo de mejorar la calidad de presentación del resumen mediante el siguiente promt:
+> "De acuerdo a los apuntes que te cargue acerca de la semana 7 necesito que me ayudes a pasarlos a un formato Markdown no quiero que aumentes nada al resumen que ya realice solo quiero que me ayudes a corregir las faltas de ortografía y a estructurar el resumen ademas necesito que revises si lo que escribí dentro del resumen tiene lógica y si no quiero que me digas que partes son las que estan mal para poderlas corregir"
+
+
+
